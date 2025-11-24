@@ -22,12 +22,15 @@ Voici le schéma représentant l'infrastructure analysée, avec son adressage IP
 On a vérifié étape par étape:
 
 1. Est-ce que l'on sait atteindre www.google.com si on contacte directement un serveur de google (8.8.8.8):
+
 --> on fait: nslookp google.com 8.8.8.8
+
 <img width="235" height="282" alt="image" src="https://github.com/user-attachments/assets/342cf18b-c665-47af-a07d-3818a0d23b56" />
 
 --> ça fonctionne, ce qui signifie que le DNS est bien fonctionnel.
 
 2. Est-ce que le résolveur répond bien sur le port 53:
+
 --> on fait: netstat -tulpn | grep :53
 
 <img width="480" height="200" alt="image" src="https://github.com/user-attachments/assets/2bbf34ba-e133-466f-bccd-e9f1ea7ef803" />
