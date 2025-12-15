@@ -1,5 +1,5 @@
 Welcome to the Admin_TS2 wiki!
-# Troubleshooting exercice 3:
+# Troubleshooting exercice 3 DNS:
 * Colard Manon
 * 27/11/2025
 * Usage des IAG : correction des formulations de phrases et orthographe, demande d'explications de certaines commandes.
